@@ -1,0 +1,110 @@
+{
+  "group_id": "b2f5fa7f-abd7-41b4-b226-d975a629dcfe",
+  "states": [
+    {
+      "character": {
+        "id": "918f91e8-ed9b-428d-9911-b7c9a8d5da39",
+        "name": "sleepy",
+        "prompt": "a mystical nine-tailed fox spirit companion. Small chibi proportions, large expressive glowing eyes, fluffy layered fur. Nine flowing tails arranged in a gentle fan shape behind the body, subtly animated feel. The creature has a magical aura with soft ember-like glow around its body, suggesting inner energy. Color palette: deep orange, crimson red, and warm gold highlights with subtle shadowing for depth. The design should feel powerful yet cute, like a guardian spirit. Simple clean silhouette optimized for readability at very small scale. Idle pose standing or sitting calmly, facing slightly forward. Transparent background, game sprite style, crisp edges, no blur, no text.",
+        "size": {
+          "width": 92,
+          "height": 92
+        },
+        "template_id": "dog",
+        "directions": 8,
+        "view": "low top-down",
+        "created_at": "2026-05-30T20:28:18.066825+00:00"
+      },
+      "folder": "sleepy",
+      "frames": {
+        "rotations": {
+          "south": "sleepy/rotations/south.png",
+          "south-east": "sleepy/rotations/south-east.png",
+          "east": "sleepy/rotations/east.png",
+          "north-east": "sleepy/rotations/north-east.png",
+          "north": "sleepy/rotations/north.png",
+          "north-west": "sleepy/rotations/north-west.png",
+          "west": "sleepy/rotations/west.png",
+          "south-west": "sleepy/rotations/south-west.png"
+        },
+        "animations": {
+          "animation-79da034e": {
+            "south": [
+              "sleepy/animations/animation-79da034e/south/frame_000.png",
+              "sleepy/animations/animation-79da034e/south/frame_001.png",
+              "sleepy/animations/animation-79da034e/south/frame_002.png",
+              "sleepy/animations/animation-79da034e/south/frame_003.png"
+            ],
+            "south-east": [
+              "sleepy/animations/animation-79da034e/south-east/frame_000.png",
+              "sleepy/animations/animation-79da034e/south-east/frame_001.png",
+              "sleepy/animations/animation-79da034e/south-east/frame_002.png",
+              "sleepy/animations/animation-79da034e/south-east/frame_003.png"
+            ]
+          }
+        }
+
+      }
+    },
+    {
+      "character": {
+        "id": "4ca8c59c-7c85-4a02-b8fc-124b3d55f463",
+        "name": "excited",
+        "prompt": "Wide sparkling eyes, open happy mouth, energetic expression. Body slightly lifted as if bouncing or mid-hop. Nine tails spread outward dramatically in dynamic motion arcs. Bright intensified magical aura with glowing sparks and energy embers. Strong vibrant orange and gold highlights with high energy contrast. Transparent background, crisp pixel art, game sprite style.",
+        "size": {
+          "width": 92,
+          "height": 92
+        },
+        "template_id": "dog",
+        "directions": 8,
+        "view": "low top-down",
+        "created_at": "2026-05-30T20:43:33.705089+00:00"
+      },
+      "folder": "excited",
+      "frames": {
+        "rotations": {
+          "south": "excited/rotations/south.png",
+          "south-east": "excited/rotations/south-east.png",
+          "east": "excited/rotations/east.png",
+          "north-east": "excited/rotations/north-east.png",
+          "north": "excited/rotations/north.png",
+          "north-west": "excited/rotations/north-west.png",
+          "west": "excited/rotations/west.png",
+          "south-west": "excited/rotations/south-west.png"
+        },
+        "animations": {}
+      }
+    },
+    {
+      "character": {
+        "id": "happy-c98b-4df8-873f-7589d2a2c90e",
+        "name": "happy",
+        "prompt": "Eyes slightly closed in joy, small cheerful smile, ears perked up. Nine tails gently wagging in a soft curved motion behind it. Light sparkle particles around the body, warmer glow aura. Same orange-red-gold palette, brighter highlights. Friendly energetic posture, slightly bouncing feel. Transparent background, crisp pixel art, game sprite style.",
+        "size": {
+          "width": 92,
+          "height": 92
+        },
+        "template_id": "dog",
+        "directions": 8,
+        "view": "low top-down",
+        "created_at": "2026-05-30T20:43:33.802183+00:00"
+      },
+      "folder": "happy",
+      "frames": {
+        "rotations": {
+          "south": "happy/rotations/south.png",
+          "south-east": "happy/rotations/south-east.png",
+          "east": "happy/rotations/east.png",
+          "north-east": "happy/rotations/north-east.png",
+          "north": "happy/rotations/north.png",
+          "north-west": "happy/rotations/north-west.png",
+          "west": "happy/rotations/west.png",
+          "south-west": "happy/rotations/south-west.png"
+        },
+        "animations": {}
+      }
+    }
+  ],
+  "export_version": "3.0",
+  "export_date": "2026-05-30T23:57:48.094383"
+}
